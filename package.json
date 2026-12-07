@@ -14,17 +14,17 @@
   "homepage": "http://matorral.dev/",
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "autoprefixer": "^10.7.0",
-    "postcss": "^8.5.33",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
     "postcss-import": "^17.0.1",
     "postcss-nested": "^9.0.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
     "daisyui": "^5.8.3",
     "htmx-ext-ws": "^2.0.4",
     "htmx.org": "^2.0.11",
